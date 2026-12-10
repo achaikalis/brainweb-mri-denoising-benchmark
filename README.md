@@ -36,6 +36,7 @@ which mnc2nii
 mnc2nii -help
 ```
 
+```bibtex
 @inproceedings{cocosco1997brainweb,
   author    = {Cocosco, Chris A. and Kollokian, Vasken and Kwan, Remi K.-S. and Evans, Alan C.},
   title     = {{BrainWeb}: Online Interface to a {3D} {MRI} Simulated Brain Database},
@@ -47,3 +48,4 @@ mnc2nii -help
   address   = {Copenhagen},
   month     = {May}
 }
+```
