@@ -1,0 +1,149 @@
+{
+  "seed": 2026,
+  "volumes": [
+    {
+      "source": "data/raw/nifti/T1_ICBM_normal_1mm_pn0_rf0.nii.gz",
+      "seed": 2026,
+      "conditions": [
+        {
+          "label": "awgn 3%",
+          "model": "awgn",
+          "fraction": 0.03,
+          "sigma": 35.9,
+          "output": "data/degraded/T1_pn0_rf0_awgn.nii.gz",
+          "source": "data/raw/nifti/T1_ICBM_normal_1mm_pn0_rf0.nii.gz",
+          "seed": 2026,
+          "intensity_range": [
+            -178.56973857721616,
+            1309.3753784961848
+          ],
+          "mean_absolute_difference": 28.64367900360859
+        },
+        {
+          "label": "rician 3%",
+          "model": "rician",
+          "fraction": 0.03,
+          "sigma": 35.9,
+          "output": "data/degraded/T1_pn0_rf0_rician.nii.gz",
+          "source": "data/raw/nifti/T1_ICBM_normal_1mm_pn0_rf0.nii.gz",
+          "seed": 2026,
+          "intensity_range": [
+            0.008603349452547931,
+            1309.5520313120587
+          ],
+          "mean_absolute_difference": 34.0930446256199
+        },
+        {
+          "label": "awgn 9%",
+          "model": "awgn",
+          "fraction": 0.09,
+          "sigma": 107.7,
+          "output": "data/degraded/T1_pn0_rf0_awgn9.nii.gz",
+          "source": "data/raw/nifti/T1_ICBM_normal_1mm_pn0_rf0.nii.gz",
+          "seed": 2026,
+          "intensity_range": [
+            -535.7092159749192,
+            1603.1194454425724
+          ],
+          "mean_absolute_difference": 85.93103701082578
+        }
+      ]
+    },
+    {
+      "source": "data/raw/nifti/T2_ICBM_normal_1mm_pn0_rf0.nii.gz",
+      "seed": 2026,
+      "conditions": [
+        {
+          "label": "awgn 3%",
+          "model": "awgn",
+          "fraction": 0.03,
+          "sigma": 142.25,
+          "output": "data/degraded/T2_pn0_rf0_awgn.nii.gz",
+          "source": "data/raw/nifti/T2_ICBM_normal_1mm_pn0_rf0.nii.gz",
+          "seed": 2026,
+          "intensity_range": [
+            -705.2567313277267,
+            5264.727260566254
+          ],
+          "mean_absolute_difference": 113.49758602404798
+        },
+        {
+          "label": "rician 3%",
+          "model": "rician",
+          "fraction": 0.03,
+          "sigma": 142.25,
+          "output": "data/degraded/T2_pn0_rf0_rician.nii.gz",
+          "source": "data/raw/nifti/T2_ICBM_normal_1mm_pn0_rf0.nii.gz",
+          "seed": 2026,
+          "intensity_range": [
+            0.2411829451405031,
+            5266.183837832892
+          ],
+          "mean_absolute_difference": 128.6995295430078
+        },
+        {
+          "label": "awgn 9%",
+          "model": "awgn",
+          "fraction": 0.09,
+          "sigma": 426.75,
+          "output": "data/degraded/T2_pn0_rf0_awgn9.nii.gz",
+          "source": "data/raw/nifti/T2_ICBM_normal_1mm_pn0_rf0.nii.gz",
+          "seed": 2026,
+          "intensity_range": [
+            -2120.384604860408,
+            6554.303852011262
+          ],
+          "mean_absolute_difference": 340.4927580721439
+        }
+      ]
+    },
+    {
+      "source": "data/raw/nifti/PD_ICBM_normal_1mm_pn0_rf0.nii.gz",
+      "seed": 2026,
+      "conditions": [
+        {
+          "label": "awgn 3%",
+          "model": "awgn",
+          "fraction": 0.03,
+          "sigma": 184.08,
+          "output": "data/degraded/PD_pn0_rf0_awgn.nii.gz",
+          "source": "data/raw/nifti/PD_ICBM_normal_1mm_pn0_rf0.nii.gz",
+          "seed": 2026,
+          "intensity_range": [
+            -912.6578252076245,
+            6813.529837221529
+          ],
+          "mean_absolute_difference": 146.8726582446872
+        },
+        {
+          "label": "rician 3%",
+          "model": "rician",
+          "fraction": 0.03,
+          "sigma": 184.08,
+          "output": "data/degraded/PD_pn0_rf0_rician.nii.gz",
+          "source": "data/raw/nifti/PD_ICBM_normal_1mm_pn0_rf0.nii.gz",
+          "seed": 2026,
+          "intensity_range": [
+            0.06228278132528623,
+            6815.414553213669
+          ],
+          "mean_absolute_difference": 165.8527289918781
+        },
+        {
+          "label": "awgn 9%",
+          "model": "awgn",
+          "fraction": 0.09,
+          "sigma": 552.24,
+          "output": "data/degraded/PD_pn0_rf0_awgn9.nii.gz",
+          "source": "data/raw/nifti/PD_ICBM_normal_1mm_pn0_rf0.nii.gz",
+          "seed": 2026,
+          "intensity_range": [
+            -2743.917853045206,
+            8482.31900385209
+          ],
+          "mean_absolute_difference": 440.61797473406153
+        }
+      ]
+    }
+  ]
+}

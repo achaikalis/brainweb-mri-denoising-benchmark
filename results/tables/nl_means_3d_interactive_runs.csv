@@ -1,0 +1,5 @@
+filter,modality,dataset,domain,param_search_radius,param_block_radius,param_stride,param_beta,param_sigma,param_preselect,psnr,ssim,seconds
+nlm_3d_blockwise,T1,raw pn1 (1%),64^3 ROI centred on axial slice 90 (metrics on the ROI),5.0,3.0,1.0,1.0,0.0,True,40.251304658569545,0.9811609662308687,39.82799995999994
+nlm_3d_voxelwise,T1,raw pn1 (1%),"sweep, 64^3 ROI at axial slice 90",,,,0.1,,,47.17426648507657,0.9970525607912383,25.09969397399982
+nlm_3d_voxelwise,T1,raw pn1 (1%),"sweep, 64^3 ROI at axial slice 90",,,,1.05,,,44.86209247291528,0.9936204617327269,23.507085938001183
+nlm_3d_voxelwise,T1,raw pn1 (1%),"sweep, 64^3 ROI at axial slice 90",,,,2.0,,,42.727667633975024,0.9911293042054562,23.56617813699995

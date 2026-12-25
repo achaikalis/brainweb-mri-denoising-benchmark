@@ -1,0 +1,8 @@
+{
+  "input_filename": "/tmp/tmpr3u1aafz/PD_ICBM_normal_1mm_pn9_rf0.mnc",
+  "output_filename": "/home/andreas/workspaces/brainweb-mri-denoising-benchmark/data/raw/nifti/PD_ICBM_normal_1mm_pn9_rf0.nii.gz",
+  "status": "success",
+  "stdout": "found zspace at 0 0\nfound yspace at 1 1\nfound xspace at 2 2\n0 2 0 1 181 1.000000\n1 1 1 1 217 1.000000\n2 0 2 1 181 1.000000\n",
+  "stderr": "",
+  "returncode": 0
+}
